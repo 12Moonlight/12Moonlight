@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <title>RAG · Retrieval-Augmented Generation</title>
+  <rect x="3" y="7" width="21" height="28" rx="3" fill="#62c8b8"/>
+  <rect x="7" y="3" width="21" height="28" rx="3" fill="#5377cf"/>
+  <path d="M12 10h11m-11 5h7m-7 5h4" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="26" cy="25" r="8" fill="#e4f6ff" stroke="#293f79" stroke-width="3"/>
+  <path d="m32 31 5 5" stroke="#293f79" stroke-width="4" stroke-linecap="round"/>
+  <path d="m26 19 1.5 4.5L32 25l-4.5 1.5L26 31l-1.5-4.5L20 25l4.5-1.5Z" fill="#df8d16"/>
+</svg>
