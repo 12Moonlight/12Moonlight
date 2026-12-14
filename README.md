@@ -13,22 +13,58 @@ I study data science and big data technology. I build tools that help people ask
 - **Document search** · I’m exploring how to link generated answers back to the exact paragraph or table that supports them.
 - **Open source** · [Adding five telescope models to AstroProc](https://github.com/mayersjd/AstroProc/pull/142)
 
-### Toolbox
+<div align="center">
+  <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50" alt="" /> <b><i>My Tech Toolbox</i></b>
+</div>
 
-<table align="center">
-<tr><th width="33%">Languages</th><th width="33%">Front-end</th><th width="33%">Back-end</th></tr>
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=py,java,r" width="132" alt="Python, Java, R"><br>Python · Java · R · SQL</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=html,react,vue" width="132" alt="HTML, React, Vue"><br>HTML · React · Vue</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=spring,nodejs" width="86" alt="Spring Boot, Node.js"><br>Spring Boot · Node.js</td>
-</tr>
-<tr><th>Databases</th><th>Data &amp; AI</th><th>Tools &amp; Systems</th></tr>
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,redis" width="132" alt="MySQL, PostgreSQL, Redis"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neo4j/neo4j-original.svg" width="42" alt="Neo4j"><br>MySQL · PostgreSQL<br>Redis · Neo4j</td>
-<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" width="42" alt="Spark"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="42" alt="Streamlit"><br>Spark · Hive · Streamlit<br>RAG · LangGraph · Dify</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=linux,docker,git,vscode" width="178" alt="Linux, Docker, Git, VS Code"><br>Linux · Docker · Git · VS Code</td>
-</tr>
-</table>
+<br>
+
+<p align="center">
+  <kbd>
+    <kbd>Languages</kbd><br><br>
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" title="R" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_sql.svg" alt="SQL" title="SQL" />
+  </kbd>
+  <kbd>
+    <kbd>Front-end</kbd><br><br>
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" title="HTML" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" alt="Vue" title="Vue" />
+  </kbd>
+  <kbd>
+    <kbd>Databases</kbd><br><br>
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/neo4j/neo4j-original.svg" alt="Neo4j" title="Neo4j" />
+  </kbd>
+  <br><br>
+  <kbd>
+    <kbd>Back-end</kbd><br><br>
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" />
+  </kbd>
+  <kbd>
+    <kbd>Data &amp; AI</kbd><br><br>
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg" alt="Apache Spark" title="Apache Spark" />
+    <img width="30" height="30" src="https://cdn.simpleicons.org/apachehive/F2B705" alt="Apache Hive" title="Apache Hive" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" title="Streamlit" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/langgraph-color.svg" alt="LangGraph" title="LangGraph" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/dify-color.svg" alt="Dify" title="Dify" />
+    <img width="30" height="30" src="./assets/rag.svg" alt="RAG" title="RAG" />
+  </kbd>
+  <kbd>
+    <kbd>Tools</kbd><br><br>
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" />
+    <img width="30" height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" />
+  </kbd>
+  <br>
+  <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="50" alt="" />
+</p>
 
 ### GitHub activity
 
