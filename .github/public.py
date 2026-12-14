@@ -9,6 +9,28 @@ def api(path):
     with urlopen(req, timeout=25) as r:
         return json.load(r)
 
+def with_stars(md, repos):
+    from urllib.parse import quote
+    original = [r for r in repos if not r['fork'] and not r['private']]
+    original.sort(key=lambda r: (-r['stargazers_count'], r['full_name']))
+    names = [r['full_name'] for r in original if r['stargazers_count']][:5]
+    targets = names or ['12Moonlight/12Moonlight']
+    query = 'repos=' + quote(','.join(targets), safe=',/') + '&amp;type=date&amp;legend=top-left'
+    url = 'https://www.star-history.com/?' + query
+    src = 'https://api.star-history.com/chart?' + query
+    image = '<img width="100%" src="./assets/star-start.svg" alt="12Moonlight/12Moonlight · 0 stars" />'
+    if names:
+        image = (f'<picture>\n    <source media="(prefers-color-scheme: dark)" srcset="{src}&amp;theme=dark" />\n'
+                 f'    <img width="100%" src="{src}" alt="Star history of {escape(", ".join(names))}" />\n  </picture>')
+    begin, end = '<!--STARS:START-->', '<!--STARS:END-->'
+    assert md.count(begin) == md.count(end) <= 1
+    if begin in md:
+        md = md.split(begin)[0] + md.split(end)[1]
+    return (md.rstrip() + '\n\n' + begin + '\n### Star History\n\n'
+            + f'<a href="{url}">\n  {image}\n</a>\n\n'
+            + f'<p align="center"><a href="{url}">Explore on Star History ↗</a></p>\n' + end + '\n')
+
+
 def update():
     user = '12Moonlight'
     repos = []
@@ -42,7 +64,7 @@ def update():
         pieces.append('<text x="480" y="100">No primary language reported yet</text>')
     Path('activity.svg').write_text(''.join(pieces)+'</svg>')
     path = Path('README.md')
-    md = path.read_text()
+    md = with_stars(path.read_text(), repos)
     start,end = '<!--PUBLIC:START-->','<!--PUBLIC:END-->'
     assert md.count(start)==md.count(end)==1
     path.write_text(md.split(start)[0]+start+'\n<img width="100%" src="./activity.svg" alt="Public GitHub activity and primary languages" />\n'+end+md.split(end)[1])
