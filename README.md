@@ -50,7 +50,16 @@ I study data science and big data technology. I build tools that help people ask
 ### Coding rhythm
 
 <!--START_SECTION:waka-->
-[View my contribution calendar](https://github.com/12Moonlight#year-list-container)
+**I'm an early 🐣**
+
+Latest 7 indexed public commits · Asia/Shanghai
+
+```text
+🌞 Morning              0 commits   ░░░░░░░░░░░░░░░░░░░░   0.0%
+🌆 Daytime              7 commits   ████████████████████ 100.0%
+🌃 Evening              0 commits   ░░░░░░░░░░░░░░░░░░░░   0.0%
+🌙 Night                0 commits   ░░░░░░░░░░░░░░░░░░░░   0.0%
+```
 <!--END_SECTION:waka-->
 
 ---
