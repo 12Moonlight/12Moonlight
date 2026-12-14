@@ -1,0 +1,62 @@
+name: Refresh profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 16 * * *'
+  push:
+    paths: ['.github/workflows/profile.yml', '.github/public.py']
+permissions:
+  contents: write
+concurrency: profile-refresh
+jobs:
+  public:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/public.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md activity.svg
+          git diff --cached --quiet || (git commit -m "Refresh public activity" && git push)
+  rhythm:
+    needs: public
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    steps:
+      - id: check
+        env:
+          PAT: ${{ secrets.GH_TOKEN }}
+          WAKA: ${{ secrets.WAKATIME_API_KEY }}
+        run: |
+          if [[ -n "$PAT" && -n "$WAKA" ]]; then
+            echo "ready=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Skipping coding statistics until both secrets are configured."
+          fi
+      - uses: anmol098/waka-readme-stats@f3a05a90cddf436185171f5c2d91af3478fc10c3
+        if: steps.check.outputs.ready == 'yes'
+        with:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          PUSH_TOKEN: ${{ github.token }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_COMMIT: 'True'
+          SHOW_TIMEZONE: 'True'
+          SHOW_LANGUAGE: 'True'
+          SHOW_EDITORS: 'True'
+          SHOW_OS: 'True'
+          SHOW_PROJECTS: 'False'
+          SHOW_AI_CODING: 'False'
+          SHOW_AI_CODE_TIME: 'False'
+          SHOW_DAYS_OF_WEEK: 'False'
+          SHOW_LANGUAGE_PER_REPO: 'False'
+          SHOW_SHORT_INFO: 'False'
+          SHOW_TOTAL_CODE_TIME: 'False'
+          SHOW_PROFILE_VIEWS: 'False'
+          SHOW_LOC_CHART: 'False'
+          SHOW_LINES_OF_CODE: 'False'
+          SHOW_UPDATED_DATE: 'True'
+          COMMIT_SINGLE: 'False'
+          BAR_STYLE: text
