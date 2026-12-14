@@ -8,11 +8,8 @@
 ### About me
 
 I study data science and big data technology. I build tools that help people ask questions about data and check where the answers come from.
-
-- **Text to SQL** · I test generated queries against real e-commerce data. A matching row count can still hide a wrong answer.
-- **Document search** · I’m exploring how to link generated answers back to the exact paragraph or table that supports them.
-- **Open source** · [Adding five telescope models to AstroProc](https://github.com/mayersjd/AstroProc/pull/142)
-
+- 💬 I'm always open to discussions, collaborations, and learning together!
+- 📫 How to reach me:3249701580@qq.com
 <div align="center">
   <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50" alt="" /> <b><i>My Tech Toolbox</i></b>
 </div>
