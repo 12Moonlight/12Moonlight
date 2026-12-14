@@ -31,6 +31,17 @@ I study data science and big data technology. I build tools that help people ask
 <img width="100%" src="./activity.svg" alt="Public GitHub activity and primary languages" />
 <!--PUBLIC:END-->
 
+### 3D contribution calendar
+
+<a href="https://github.com/12Moonlight#year-list-container"><img width="100%" src="./profile-3d-contrib/profile-gitblock.svg" alt="A year of contributions in colorful 3D blocks, with activity and language breakdowns" /></a>
+
+<details>
+<summary>🌙 Moonlight view</summary>
+
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="My GitHub contributions in the night rainbow theme" />
+
+</details>
+
 ### Coding rhythm
 
 <!--START_SECTION:waka-->
