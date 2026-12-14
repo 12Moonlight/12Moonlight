@@ -24,7 +24,7 @@ I study data science and big data technology. I build tools that help people ask
 </tr>
 <tr><th>Databases</th><th>Data &amp; AI</th><th>Tools &amp; Systems</th></tr>
 <tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,redis" width="132" alt="MySQL, PostgreSQL, Redis"><br>MySQL · PostgreSQL · Redis</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,redis" width="132" alt="MySQL, PostgreSQL, Redis"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neo4j/neo4j-original.svg" width="42" alt="Neo4j"><br>MySQL · PostgreSQL<br>Redis · Neo4j</td>
 <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" width="42" alt="Spark"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="42" alt="Streamlit"><br>Spark · Hive · Streamlit<br>RAG · LangGraph · Dify</td>
 <td align="center"><img src="https://skillicons.dev/icons?i=linux,docker,git,vscode" width="178" alt="Linux, Docker, Git, VS Code"><br>Linux · Docker · Git · VS Code</td>
 </tr>
