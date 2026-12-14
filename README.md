@@ -28,7 +28,7 @@ I study data science and big data technology. I build tools that help people ask
 ### GitHub activity
 
 <!--PUBLIC:START-->
-[Public repositories](https://github.com/12Moonlight?tab=repositories) · [Pull requests](https://github.com/pulls?q=is%3Apr+author%3A12Moonlight)
+<img width="100%" src="./activity.svg" alt="Public GitHub activity and primary languages" />
 <!--PUBLIC:END-->
 
 ### Coding rhythm
