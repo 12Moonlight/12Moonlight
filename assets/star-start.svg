@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="246" viewBox="0 0 900 246" font-family="DejaVu Sans,sans-serif">
+<rect width="900" height="246" rx="16" fill="#161e40"/>
+<text x="32" y="43" fill="#a6e9eb" font-size="19">12Moonlight / 12Moonlight</text>
+<text x="864" y="43" text-anchor="end" fill="#ffda8b" font-size="21">☆  0 stars</text>
+<path d="M58 80H862 M58 126H862" stroke="#344267" stroke-dasharray="5 6"/>
+<path d="M58 70V179H862" fill="none" stroke="#7887ac"/>
+<text x="31" y="185" fill="#c3d3ed" font-size="16">0</text>
+<circle cx="860" cy="179" r="12" fill="#83dce4" opacity=".16"/><circle cx="860" cy="179" r="5" fill="#83dce4"/>
+<text x="460" y="131" fill="#e5edff" text-anchor="middle" font-size="17">The chart starts with the first star.</text>
+<text x="862" y="215" text-anchor="end" fill="#acc1df" font-size="15">Latest update</text>
+</svg>
