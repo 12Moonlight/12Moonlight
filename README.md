@@ -101,3 +101,13 @@ Latest 7 indexed public commits · Asia/Shanghai
 ---
 
 <p align="center">Interested in Text2SQL or retrieval evaluation? <a href="https://github.com/12Moonlight/12Moonlight/issues/new">Start a public conversation ↗</a></p>
+
+<!--STARS:START-->
+### Star History
+
+<a href="https://www.star-history.com/?repos=12Moonlight/12Moonlight&amp;type=date&amp;legend=top-left">
+  <img width="100%" src="./assets/star-start.svg" alt="12Moonlight/12Moonlight · 0 stars" />
+</a>
+
+<p align="center"><a href="https://www.star-history.com/?repos=12Moonlight/12Moonlight&amp;type=date&amp;legend=top-left">Explore on Star History ↗</a></p>
+<!--STARS:END-->
