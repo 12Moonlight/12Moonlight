@@ -16,12 +16,17 @@ I study data science and big data technology. I build tools that help people ask
 ### Toolbox
 
 <table align="center">
-<tr><th>Languages</th><th>Data</th><th>AI applications</th><th>Tools</th></tr>
+<tr><th width="33%">Languages</th><th width="33%">Front-end</th><th width="33%">Back-end</th></tr>
 <tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=py,java,r" width="124" alt="Python, Java, R"><br>Python · Java · R</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=postgres,mysql" width="82" alt="PostgreSQL, MySQL"><br>SQL · Spark · Hive</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=py,regex" width="82" alt="Python and regular expressions"><br>RAG · LangGraph · Dify</td>
-<td align="center"><img src="https://skillicons.dev/icons?i=docker,git,vscode" width="124" alt="Docker, Git, VS Code"><br>Docker · Git · VS Code</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=py,java,r" width="132" alt="Python, Java, R"><br>Python · Java · R · SQL</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=html,react,vue" width="132" alt="HTML, React, Vue"><br>HTML · React · Vue</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=spring,nodejs" width="86" alt="Spring Boot, Node.js"><br>Spring Boot · Node.js</td>
+</tr>
+<tr><th>Databases</th><th>Data &amp; AI</th><th>Tools &amp; Systems</th></tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=mysql,postgres,redis" width="132" alt="MySQL, PostgreSQL, Redis"><br>MySQL · PostgreSQL · Redis</td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" width="42" alt="Spark"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" width="42" alt="Streamlit"><br>Spark · Hive · Streamlit<br>RAG · LangGraph · Dify</td>
+<td align="center"><img src="https://skillicons.dev/icons?i=linux,docker,git,vscode" width="178" alt="Linux, Docker, Git, VS Code"><br>Linux · Docker · Git · VS Code</td>
 </tr>
 </table>
 
