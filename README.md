@@ -93,6 +93,26 @@ Latest 20 indexed public commits · Asia/Shanghai
 🌃 Evening              2 commits   ██░░░░░░░░░░░░░░░░░░  10.0%
 🌙 Night                0 commits   ░░░░░░░░░░░░░░░░░░░░   0.0%
 ```
+
+**📊 This week I spent my time on**
+
+```text
+💬 Languages
+Java                      4h 53m   █████████░░░░░░░░░░░  45.1%
+Python                    2h 19m   ████░░░░░░░░░░░░░░░░  21.4%
+HTML                      2h 15m   ████░░░░░░░░░░░░░░░░  20.7%
+Other                        38m   █░░░░░░░░░░░░░░░░░░░   5.8%
+JSON                         16m   ░░░░░░░░░░░░░░░░░░░░   2.4%
+Markdown                     14m   ░░░░░░░░░░░░░░░░░░░░   2.2%
+Vue                           8m   ░░░░░░░░░░░░░░░░░░░░   1.2%
+
+🔥 Editors
+Codex Vscode             10h 47m   ████████████████████  99.6%
+VS Code                       2m   ░░░░░░░░░░░░░░░░░░░░   0.4%
+
+💻 Operating systems
+Windows                  10h 50m   ████████████████████ 100.0%
+```
 <!--END_SECTION:waka-->
 
 ---
