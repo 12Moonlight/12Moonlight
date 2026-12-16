@@ -85,12 +85,12 @@ I study data science and big data technology. I build tools that help people ask
 <!--START_SECTION:waka-->
 **I'm an early 🐣**
 
-Latest 20 indexed public commits · Asia/Shanghai
+Latest 21 indexed public commits · Asia/Shanghai
 
 ```text
-🌞 Morning              1 commits   █░░░░░░░░░░░░░░░░░░░   5.0%
-🌆 Daytime             17 commits   █████████████████░░░  85.0%
-🌃 Evening              2 commits   ██░░░░░░░░░░░░░░░░░░  10.0%
+🌞 Morning              2 commits   ██░░░░░░░░░░░░░░░░░░   9.5%
+🌆 Daytime             17 commits   ████████████████░░░░  81.0%
+🌃 Evening              2 commits   ██░░░░░░░░░░░░░░░░░░   9.5%
 🌙 Night                0 commits   ░░░░░░░░░░░░░░░░░░░░   0.0%
 ```
 
@@ -98,20 +98,20 @@ Latest 20 indexed public commits · Asia/Shanghai
 
 ```text
 💬 Languages
-Java                      4h 53m   █████████░░░░░░░░░░░  45.1%
-Python                    2h 19m   ████░░░░░░░░░░░░░░░░  21.4%
-HTML                      2h 15m   ████░░░░░░░░░░░░░░░░  20.7%
-Other                        38m   █░░░░░░░░░░░░░░░░░░░   5.8%
-JSON                         16m   ░░░░░░░░░░░░░░░░░░░░   2.4%
-Markdown                     14m   ░░░░░░░░░░░░░░░░░░░░   2.2%
-Vue                           8m   ░░░░░░░░░░░░░░░░░░░░   1.2%
+Python                    6h 05m   ██████████░░░░░░░░░░  48.5%
+Java                      3h 17m   █████░░░░░░░░░░░░░░░  26.2%
+HTML                      1h 24m   ██░░░░░░░░░░░░░░░░░░  11.2%
+Other                        38m   █░░░░░░░░░░░░░░░░░░░   5.0%
+Markdown                     22m   █░░░░░░░░░░░░░░░░░░░   2.9%
+JSON                         18m   ░░░░░░░░░░░░░░░░░░░░   2.3%
+Bash                         11m   ░░░░░░░░░░░░░░░░░░░░   1.4%
 
 🔥 Editors
-Codex Vscode             10h 47m   ████████████████████  99.6%
-VS Code                       2m   ░░░░░░░░░░░░░░░░░░░░   0.4%
+Codex Vscode             11h 53m   ███████████████████░  94.7%
+VS Code                      40m   █░░░░░░░░░░░░░░░░░░░   5.3%
 
 💻 Operating systems
-Windows                  10h 50m   ████████████████████ 100.0%
+Windows                  12h 33m   ████████████████████ 100.0%
 ```
 <!--END_SECTION:waka-->
 
