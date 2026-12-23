@@ -85,33 +85,34 @@ I study data science and big data technology. I build tools that help people ask
 <!--START_SECTION:waka-->
 **I'm an early 🐣**
 
-Latest 28 indexed public commits · Asia/Shanghai
+Latest 29 indexed public commits · Asia/Shanghai
 
 ```text
-🌞 Morning              2 commits   █░░░░░░░░░░░░░░░░░░░   7.1%
-🌆 Daytime             21 commits   ███████████████░░░░░  75.0%
-🌃 Evening              4 commits   ███░░░░░░░░░░░░░░░░░  14.3%
-🌙 Night                1 commits   █░░░░░░░░░░░░░░░░░░░   3.6%
+🌞 Morning              2 commits   █░░░░░░░░░░░░░░░░░░░   6.9%
+🌆 Daytime             21 commits   ██████████████░░░░░░  72.4%
+🌃 Evening              5 commits   ███░░░░░░░░░░░░░░░░░  17.2%
+🌙 Night                1 commits   █░░░░░░░░░░░░░░░░░░░   3.4%
 ```
 
 **📊 This week I spent my time on**
 
 ```text
 💬 Languages
-Python                   11h 04m   ████████████░░░░░░░░  57.6%
-Markdown                  3h 56m   ████░░░░░░░░░░░░░░░░  20.5%
-Other                     1h 30m   ██░░░░░░░░░░░░░░░░░░   7.8%
-Diff                         56m   █░░░░░░░░░░░░░░░░░░░   4.8%
+Python                    9h 13m   █████████░░░░░░░░░░░  47.1%
+Markdown                  4h 31m   █████░░░░░░░░░░░░░░░  23.1%
+Other                     2h 35m   ███░░░░░░░░░░░░░░░░░  13.2%
+Diff                         56m   █░░░░░░░░░░░░░░░░░░░   4.7%
 Git Config                   39m   █░░░░░░░░░░░░░░░░░░░   3.4%
-TypeScript                   26m   ░░░░░░░░░░░░░░░░░░░░   2.2%
-Bash                         20m   ░░░░░░░░░░░░░░░░░░░░   1.7%
+Java                         32m   █░░░░░░░░░░░░░░░░░░░   2.7%
+Bash                         28m   ░░░░░░░░░░░░░░░░░░░░   2.4%
 
 🔥 Editors
-Codex Vscode             17h 36m   ██████████████████░░  91.7%
-VS Code                   1h 35m   ██░░░░░░░░░░░░░░░░░░   8.3%
+Codex Vscode             16h 50m   █████████████████░░░  86.0%
+VS Code                   1h 42m   ██░░░░░░░░░░░░░░░░░░   8.7%
+Antigravity Desktop       1h 02m   █░░░░░░░░░░░░░░░░░░░   5.2%
 
 💻 Operating systems
-Windows                  19h 11m   ████████████████████ 100.0%
+Windows                  19h 34m   ████████████████████ 100.0%
 ```
 <!--END_SECTION:waka-->
 
