@@ -98,21 +98,21 @@ Latest 29 indexed public commits · Asia/Shanghai
 
 ```text
 💬 Languages
-Python                    9h 13m   █████████░░░░░░░░░░░  47.1%
-Markdown                  4h 31m   █████░░░░░░░░░░░░░░░  23.1%
-Other                     2h 35m   ███░░░░░░░░░░░░░░░░░  13.2%
-Diff                         56m   █░░░░░░░░░░░░░░░░░░░   4.7%
-Git Config                   39m   █░░░░░░░░░░░░░░░░░░░   3.4%
-Java                         32m   █░░░░░░░░░░░░░░░░░░░   2.7%
-Bash                         28m   ░░░░░░░░░░░░░░░░░░░░   2.4%
+Python                    6h 16m   ███████░░░░░░░░░░░░░  36.9%
+Markdown                  4h 17m   █████░░░░░░░░░░░░░░░  25.2%
+Other                     2h 45m   ███░░░░░░░░░░░░░░░░░  16.2%
+Diff                         56m   █░░░░░░░░░░░░░░░░░░░   5.5%
+Git Config                   39m   █░░░░░░░░░░░░░░░░░░░   3.9%
+Java                         31m   █░░░░░░░░░░░░░░░░░░░   3.1%
+Bash                         28m   █░░░░░░░░░░░░░░░░░░░   2.8%
 
 🔥 Editors
-Codex Vscode             16h 50m   █████████████████░░░  86.0%
-VS Code                   1h 42m   ██░░░░░░░░░░░░░░░░░░   8.7%
-Antigravity Desktop       1h 02m   █░░░░░░░░░░░░░░░░░░░   5.2%
+Codex Vscode             13h 51m   ████████████████░░░░  81.5%
+VS Code                   1h 35m   ██░░░░░░░░░░░░░░░░░░   9.3%
+Antigravity Desktop       1h 34m   ██░░░░░░░░░░░░░░░░░░   9.2%
 
 💻 Operating systems
-Windows                  19h 34m   ████████████████████ 100.0%
+Windows                  17h 00m   ████████████████████ 100.0%
 ```
 <!--END_SECTION:waka-->
 
