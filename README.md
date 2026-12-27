@@ -85,34 +85,34 @@ I study data science and big data technology. I build tools that help people ask
 <!--START_SECTION:waka-->
 **I'm an early 🐣**
 
-Latest 33 indexed public commits · Asia/Shanghai
+Latest 35 indexed public commits · Asia/Shanghai
 
 ```text
-🌞 Morning              3 commits   ██░░░░░░░░░░░░░░░░░░   9.1%
-🌆 Daytime             23 commits   ██████████████░░░░░░  69.7%
-🌃 Evening              5 commits   ███░░░░░░░░░░░░░░░░░  15.2%
-🌙 Night                2 commits   █░░░░░░░░░░░░░░░░░░░   6.1%
+🌞 Morning              3 commits   ██░░░░░░░░░░░░░░░░░░   8.6%
+🌆 Daytime             25 commits   ██████████████░░░░░░  71.4%
+🌃 Evening              5 commits   ███░░░░░░░░░░░░░░░░░  14.3%
+🌙 Night                2 commits   █░░░░░░░░░░░░░░░░░░░   5.7%
 ```
 
 **📊 This week I spent my time on**
 
 ```text
 💬 Languages
-Python                    5h 23m   ████████░░░░░░░░░░░░  40.9%
-Other                     2h 34m   ████░░░░░░░░░░░░░░░░  19.4%
-Markdown                  2h 06m   ███░░░░░░░░░░░░░░░░░  15.9%
-Diff                         56m   █░░░░░░░░░░░░░░░░░░░   7.0%
-Git Config                   39m   █░░░░░░░░░░░░░░░░░░░   5.0%
-Java                         31m   █░░░░░░░░░░░░░░░░░░░   4.0%
-YAML                         20m   █░░░░░░░░░░░░░░░░░░░   2.6%
+Python                    7h 03m   ████████░░░░░░░░░░░░  40.5%
+Other                     4h 57m   ██████░░░░░░░░░░░░░░  28.4%
+Markdown                  1h 55m   ██░░░░░░░░░░░░░░░░░░  11.0%
+YAML                      1h 42m   ██░░░░░░░░░░░░░░░░░░   9.8%
+Git Config                   39m   █░░░░░░░░░░░░░░░░░░░   3.8%
+Java                         31m   █░░░░░░░░░░░░░░░░░░░   3.0%
+Bash                         19m   ░░░░░░░░░░░░░░░░░░░░   1.9%
 
 🔥 Editors
-Codex Vscode             10h 03m   ███████████████░░░░░  76.4%
-Antigravity Desktop       1h 34m   ██░░░░░░░░░░░░░░░░░░  11.9%
-VS Code                   1h 33m   ██░░░░░░░░░░░░░░░░░░  11.7%
+Codex Vscode             12h 54m   ███████████████░░░░░  74.1%
+VS Code                   2h 57m   ███░░░░░░░░░░░░░░░░░  16.9%
+Antigravity Desktop       1h 34m   ██░░░░░░░░░░░░░░░░░░   9.0%
 
 💻 Operating systems
-Windows                  13h 10m   ████████████████████ 100.0%
+Windows                  17h 24m   ████████████████████ 100.0%
 ```
 <!--END_SECTION:waka-->
 
