@@ -85,34 +85,34 @@ I study data science and big data technology. I build tools that help people ask
 <!--START_SECTION:waka-->
 **I'm an early 🐣**
 
-Latest 42 indexed public commits · Asia/Shanghai
+Latest 44 indexed public commits · Asia/Shanghai
 
 ```text
-🌞 Morning              4 commits   ██░░░░░░░░░░░░░░░░░░   9.5%
-🌆 Daytime             29 commits   ██████████████░░░░░░  69.0%
-🌃 Evening              7 commits   ███░░░░░░░░░░░░░░░░░  16.7%
-🌙 Night                2 commits   █░░░░░░░░░░░░░░░░░░░   4.8%
+🌞 Morning              5 commits   ██░░░░░░░░░░░░░░░░░░  11.4%
+🌆 Daytime             29 commits   █████████████░░░░░░░  65.9%
+🌃 Evening              8 commits   ████░░░░░░░░░░░░░░░░  18.2%
+🌙 Night                2 commits   █░░░░░░░░░░░░░░░░░░░   4.5%
 ```
 
 **📊 This week I spent my time on**
 
 ```text
 💬 Languages
-Python                    4h 59m   █████░░░░░░░░░░░░░░░  23.9%
-Other                     4h 09m   ████░░░░░░░░░░░░░░░░  20.0%
-Java                      3h 23m   ███░░░░░░░░░░░░░░░░░  16.3%
-YAML                      2h 54m   ███░░░░░░░░░░░░░░░░░  13.9%
-Markdown                  1h 55m   ██░░░░░░░░░░░░░░░░░░   9.2%
-HTML                      1h 04m   █░░░░░░░░░░░░░░░░░░░   5.2%
-Text                         42m   █░░░░░░░░░░░░░░░░░░░   3.4%
+Other                     5h 18m   ████░░░░░░░░░░░░░░░░  22.4%
+Python                    4h 59m   ████░░░░░░░░░░░░░░░░  21.1%
+Java                      3h 23m   ███░░░░░░░░░░░░░░░░░  14.3%
+YAML                      2h 40m   ██░░░░░░░░░░░░░░░░░░  11.3%
+Vue                       2h 34m   ██░░░░░░░░░░░░░░░░░░  10.9%
+Markdown                  1h 55m   ██░░░░░░░░░░░░░░░░░░   8.1%
+HTML                      1h 04m   █░░░░░░░░░░░░░░░░░░░   4.5%
 
 🔥 Editors
-Codex Vscode             16h 06m   ███████████████░░░░░  77.4%
-VS Code                   3h 11m   ███░░░░░░░░░░░░░░░░░  15.3%
-Antigravity Desktop       1h 31m   █░░░░░░░░░░░░░░░░░░░   7.3%
+Codex Vscode             16h 06m   ██████████████░░░░░░  68.2%
+Antigravity Desktop       3h 51m   ███░░░░░░░░░░░░░░░░░  16.3%
+VS Code                   3h 40m   ███░░░░░░░░░░░░░░░░░  15.5%
 
 💻 Operating systems
-Windows                  20h 48m   ████████████████████ 100.0%
+Windows                  23h 38m   ████████████████████ 100.0%
 ```
 <!--END_SECTION:waka-->
 
